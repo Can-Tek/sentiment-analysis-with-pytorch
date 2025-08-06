@@ -1,2 +1,2 @@
-Right now ı do the projects with my old laptop so there isn't graphs also ı had some troubles with bert but when ı come to home and get my desktop pc ı will remake the projects + making graphs for better understandment
+This project was developed on limited hardware (an old laptop), which affected performance and visualization capabilities (e.g., missing training graphs, limited fine-tuning with BERT). Once I return home and have access to my desktop PC, I plan to revisit this project, improve the fine-tuning, and add better visualizations for clarity.
 dataset:https://www.kaggle.com/datasets/abhi8923shriv/sentiment-analysis-dataset
